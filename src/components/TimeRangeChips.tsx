@@ -21,10 +21,10 @@ export default function TimeRangeChips({ value, onChange }: TimeRangeChipsProps)
           onClick={() => onChange(range.value)}
           className={`
             px-4 py-2 rounded-2xl font-medium transition-all duration-200
-            focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2
+            focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2
             ${value === range.value
-              ? 'bg-sky-500 text-white shadow-soft'
-              : 'bg-white text-sand-700 hover:bg-sand-50 shadow-soft'
+              ? 'bg-cyan-500 text-white shadow-soft'
+              : 'bg-white text-gray-700 hover:bg-gray-50 shadow-soft'
             }
           `}
         >

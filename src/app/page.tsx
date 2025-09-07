@@ -64,11 +64,11 @@ export default function Home() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-sand-50 to-sand-200 p-4">
+      <div className="min-h-screen bg-white p-4">
         <div className="max-w-6xl mx-auto pt-12">
           <Header />
           <div className="flex justify-center">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-sky-500"></div>
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-cyan-500"></div>
           </div>
         </div>
       </div>
@@ -76,7 +76,7 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-sand-50 to-sand-200 p-4">
+    <div className="min-h-screen bg-white p-4">
       <div className="max-w-6xl mx-auto pt-12 pb-20">
         <Header />
         

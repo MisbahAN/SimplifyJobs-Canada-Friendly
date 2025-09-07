@@ -19,10 +19,10 @@ export default function SegmentedControl({ value, onChange }: SegmentedControlPr
           onClick={() => onChange(option.value)}
           className={`
             px-6 py-3 rounded-xl font-medium transition-all duration-200 min-w-[120px]
-            focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2
+            focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2
             ${value === option.value
-              ? 'bg-sky-500 text-white shadow-soft'
-              : 'text-sand-700 hover:bg-sand-50'
+              ? 'bg-cyan-500 text-white shadow-soft'
+              : 'text-gray-700 hover:bg-gray-50'
             }
           `}
         >
