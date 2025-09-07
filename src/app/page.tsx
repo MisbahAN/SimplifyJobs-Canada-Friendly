@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import SegmentedControl from '@/components/SegmentedControl';
 import TimeRangeChips from '@/components/TimeRangeChips';
 import JobsTable from '@/components/JobsTable';
+import Footer from '@/components/Footer';
 import { Job, LocationFilter, TimeRange } from '@/lib/types';
 import { filterJobs } from '@/lib/filters';
 
@@ -86,6 +87,8 @@ export default function Home() {
         </div>
 
         <JobsTable jobs={filteredJobs} />
+        
+        <Footer />
       </div>
     </div>
   );
