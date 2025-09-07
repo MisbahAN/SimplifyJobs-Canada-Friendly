@@ -157,7 +157,7 @@ This will fetch and normalize all ~1,400 current job postings.
 
 The application is deployed on Vercel with automated daily syncing.
 
-**Live Application**: [View Deployment Link](https://your-deployed-app.vercel.app)
+**Live Application**: [View Deployment Link](https://simplify-jobs-canada-friendly.vercel.app)
 
 The sync runs automatically twice daily at:
 - 8:15 PM UTC (2:15 PM MDT/MST) - Handles DST transitions for Edmonton timezone
