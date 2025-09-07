@@ -1,0 +1,74 @@
+[
+  {
+    "company": "Lyft",
+    "role": "Software Engineer Intern - Backend 🔥",
+    "apply_url": "https://example.com/lyft",
+    "location_raw": "Toronto, ON, Canada",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "CA",
+    "posted_at": "2025-01-15T10:30:00Z"
+  },
+  {
+    "company": "Shopify",
+    "role": "Frontend Developer Intern ⚡",
+    "apply_url": "https://example.com/shopify",
+    "location_raw": "Ottawa, ON, Canada",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "CA",
+    "posted_at": "2025-01-14T14:20:00Z"
+  },
+  {
+    "company": "Google",
+    "role": "Software Engineering Intern 🚀",
+    "apply_url": "https://example.com/google",
+    "location_raw": "Mountain View, CA, USA",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "US",
+    "posted_at": "2025-01-13T09:15:00Z"
+  },
+  {
+    "company": "Meta",
+    "role": "Data Science Intern 📊",
+    "apply_url": "https://example.com/meta",
+    "location_raw": "Menlo Park, CA, USA",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "US",
+    "posted_at": "2025-01-12T16:45:00Z"
+  },
+  {
+    "company": "Amazon",
+    "role": "SDE Intern - AWS ☁️",
+    "apply_url": "https://example.com/amazon",
+    "location_raw": "Seattle, WA, USA",
+    "flags": { "no_sponsorship": true, "us_citizenship": false, "closed": false },
+    "country": "US",
+    "posted_at": "2025-01-10T11:30:00Z"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Software Engineer Intern 💻",
+    "apply_url": "https://example.com/microsoft",
+    "location_raw": "Redmond, WA, USA",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "US",
+    "posted_at": "2025-01-08T13:20:00Z"
+  },
+  {
+    "company": "Wealthsimple",
+    "role": "Full Stack Developer Intern 💰",
+    "apply_url": "https://example.com/wealthsimple",
+    "location_raw": "Toronto, ON, Canada",
+    "flags": { "no_sponsorship": false, "us_citizenship": false, "closed": false },
+    "country": "CA",
+    "posted_at": "2025-01-05T08:10:00Z"
+  },
+  {
+    "company": "Palantir",
+    "role": "Software Engineer Intern 🔍",
+    "apply_url": "https://example.com/palantir",
+    "location_raw": "Palo Alto, CA, USA",
+    "flags": { "no_sponsorship": false, "us_citizenship": true, "closed": false },
+    "country": "US",
+    "posted_at": "2024-12-20T15:30:00Z"
+  }
+]
