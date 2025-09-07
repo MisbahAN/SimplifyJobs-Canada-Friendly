@@ -1,4 +1,4 @@
-// File: /home/project/src/app/page.tsx
+// File: /Users/misbahsmac/Desktop/GitHub/SimplifyJobs-Canada-Friendly/src/app/page.tsx
 import * as entry from '../../../src/app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

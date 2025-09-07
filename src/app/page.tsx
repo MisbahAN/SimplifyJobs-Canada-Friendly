@@ -8,7 +8,6 @@ import TimeRangeChips from '@/components/TimeRangeChips';
 import JobsTable from '@/components/JobsTable';
 import Footer from '@/components/Footer';
 import { Job, LocationFilter, TimeRange } from '@/lib/types';
-import { filterJobs } from '@/lib/filters';
 
 export default function Home() {
   const [jobs, setJobs] = useState<Job[]>([]);
@@ -24,30 +23,32 @@ export default function Home() {
 
   const [timeRange, setTimeRange] = useState<TimeRange>(() => {
     const range = searchParams.get('range');
-    return (['24h', '3d', '7d', '30d'].includes(range || '') ? range : '24h') as TimeRange;
+    return (['24h', '3d', '7d', '30d'].includes(range || '') ? range : '7d') as TimeRange;
   });
 
-  // Load jobs data
+  // Load jobs data from API with filtering
   useEffect(() => {
     async function loadJobs() {
+      setLoading(true);
       try {
-        const response = await fetch('/mock/jobs.json');
+        const response = await fetch(`/api/jobs?loc=${location}&range=${timeRange}`);
         const data = await response.json();
-        setJobs(data);
+        setJobs(data.jobs || []);
       } catch (error) {
         console.error('Failed to load jobs:', error);
+        setJobs([]);
       } finally {
         setLoading(false);
       }
     }
     loadJobs();
-  }, []);
+  }, [location, timeRange]);
 
   // Update URL when filters change
   useEffect(() => {
     const params = new URLSearchParams();
     if (location !== 'CA') params.set('loc', location);
-    if (timeRange !== '24h') params.set('range', timeRange);
+    if (timeRange !== '7d') params.set('range', timeRange);
     
     const newUrl = params.toString() ? `?${params.toString()}` : '/';
     router.replace(newUrl, { scroll: false });
@@ -61,7 +62,7 @@ export default function Home() {
     setTimeRange(newRange);
   };
 
-  const filteredJobs = filterJobs(jobs, location, timeRange);
+  // Jobs are already filtered by the API, so no client-side filtering needed
 
   if (loading) {
     return (
@@ -110,7 +111,7 @@ export default function Home() {
           </div>
         </div>
 
-        <JobsTable jobs={filteredJobs} />
+        <JobsTable jobs={jobs} />
         
         <Footer />
       </div>
