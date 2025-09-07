@@ -65,30 +65,30 @@ export default function Home() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-white p-4">
-        <div className="max-w-6xl mx-auto pt-12">
+      <div className="min-h-screen bg-gradient-to-br from-sand-50 to-sand-100 p-4">
+        <div className="max-w-6xl mx-auto pt-16">
           <Header />
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-8">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 mb-12">
             <div className="flex justify-center lg:justify-start">
               <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex mx-auto lg:mx-0">
-                <div className="px-6 py-3 rounded-xl bg-gray-200 animate-pulse min-w-[120px] h-12"></div>
-                <div className="px-6 py-3 rounded-xl bg-gray-100 animate-pulse min-w-[120px] h-12"></div>
+                <div className="px-6 py-3 rounded-xl bg-sand-200 animate-pulse min-w-[120px] h-12"></div>
+                <div className="px-6 py-3 rounded-xl bg-sand-100 animate-pulse min-w-[120px] h-12"></div>
               </div>
             </div>
             <div className="flex justify-center lg:justify-start">
               <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
-                <div className="px-4 py-2 rounded-2xl bg-gray-200 animate-pulse w-12 h-10"></div>
-                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-8 h-10"></div>
-                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-8 h-10"></div>
-                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-12 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-sand-200 animate-pulse w-12 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-sand-100 animate-pulse w-8 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-sand-100 animate-pulse w-8 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-sand-100 animate-pulse w-12 h-10"></div>
               </div>
             </div>
           </div>
-          <div className="bg-white rounded-2xl shadow-soft p-8">
+          <div className="bg-white rounded-2xl shadow-soft p-12">
             <div className="space-y-4">
-              <div className="h-4 bg-gray-200 rounded animate-pulse"></div>
-              <div className="h-4 bg-gray-100 rounded animate-pulse w-3/4"></div>
-              <div className="h-4 bg-gray-100 rounded animate-pulse w-1/2"></div>
+              <div className="h-4 bg-sand-200 rounded animate-pulse"></div>
+              <div className="h-4 bg-sand-100 rounded animate-pulse w-3/4"></div>
+              <div className="h-4 bg-sand-100 rounded animate-pulse w-1/2"></div>
             </div>
           </div>
         </div>
@@ -97,11 +97,11 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen bg-white p-4">
-      <div className="max-w-6xl mx-auto pt-12 pb-20">
+    <div className="min-h-screen bg-gradient-to-br from-sand-50 to-sand-100 p-4">
+      <div className="max-w-6xl mx-auto pt-16 pb-24">
         <Header />
         
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-8">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 mb-12">
           <div className="flex justify-center lg:justify-start">
             <SegmentedControl value={location} onChange={handleLocationChange} />
           </div>

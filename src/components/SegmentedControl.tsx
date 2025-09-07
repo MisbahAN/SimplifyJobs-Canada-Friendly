@@ -12,17 +12,20 @@ export default function SegmentedControl({ value, onChange }: SegmentedControlPr
   ];
 
   return (
-    <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex mx-auto lg:mx-0">
+    <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex mx-auto lg:mx-0" role="radiogroup" aria-label="Location filter">
       {options.map((option) => (
         <button
           key={option.value}
           onClick={() => onChange(option.value)}
+          role="radio"
+          aria-checked={value === option.value}
+          tabIndex={value === option.value ? 0 : -1}
           className={`
             px-6 py-3 rounded-xl font-medium transition-all duration-200 min-w-[120px]
-            focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2
+            focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2
             ${value === option.value
-              ? 'bg-cyan-500 text-white shadow-soft'
-              : 'text-gray-700 hover:bg-gray-50'
+              ? 'bg-sky-500 text-white shadow-soft'
+              : 'text-sand-800 hover:bg-sand-50'
             }
           `}
         >
