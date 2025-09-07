@@ -68,8 +68,28 @@ export default function Home() {
       <div className="min-h-screen bg-white p-4">
         <div className="max-w-6xl mx-auto pt-12">
           <Header />
-          <div className="flex justify-center">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-cyan-500"></div>
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-8">
+            <div className="flex justify-center lg:justify-start">
+              <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex mx-auto lg:mx-0">
+                <div className="px-6 py-3 rounded-xl bg-gray-200 animate-pulse min-w-[120px] h-12"></div>
+                <div className="px-6 py-3 rounded-xl bg-gray-100 animate-pulse min-w-[120px] h-12"></div>
+              </div>
+            </div>
+            <div className="flex justify-center lg:justify-start">
+              <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
+                <div className="px-4 py-2 rounded-2xl bg-gray-200 animate-pulse w-12 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-8 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-8 h-10"></div>
+                <div className="px-4 py-2 rounded-2xl bg-gray-100 animate-pulse w-12 h-10"></div>
+              </div>
+            </div>
+          </div>
+          <div className="bg-white rounded-2xl shadow-soft p-8">
+            <div className="space-y-4">
+              <div className="h-4 bg-gray-200 rounded animate-pulse"></div>
+              <div className="h-4 bg-gray-100 rounded animate-pulse w-3/4"></div>
+              <div className="h-4 bg-gray-100 rounded animate-pulse w-1/2"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -82,8 +102,12 @@ export default function Home() {
         <Header />
         
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-8">
-          <SegmentedControl value={location} onChange={handleLocationChange} />
-          <TimeRangeChips value={timeRange} onChange={handleTimeRangeChange} />
+          <div className="flex justify-center lg:justify-start">
+            <SegmentedControl value={location} onChange={handleLocationChange} />
+          </div>
+          <div className="flex justify-center lg:justify-start">
+            <TimeRangeChips value={timeRange} onChange={handleTimeRangeChange} />
+          </div>
         </div>
 
         <JobsTable jobs={filteredJobs} />

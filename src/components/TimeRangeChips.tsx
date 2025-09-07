@@ -14,7 +14,7 @@ export default function TimeRangeChips({ value, onChange }: TimeRangeChipsProps)
   ];
 
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
       {ranges.map((range) => (
         <button
           key={range.value}

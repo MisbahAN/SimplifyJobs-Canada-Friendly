@@ -11,7 +11,7 @@ export default function JobsTable({ jobs }: JobsTableProps) {
       <div className="bg-white rounded-2xl shadow-soft p-12 text-center">
         <div className="text-6xl mb-4">🔍</div>
         <h3 className="text-xl font-semibold text-gray-800 mb-2">
-          No jobs found
+          No results in this range
         </h3>
         <p className="text-gray-600">
           Try adjusting your filters or check back later for new opportunities.

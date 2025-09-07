@@ -12,7 +12,7 @@ export default function SegmentedControl({ value, onChange }: SegmentedControlPr
   ];
 
   return (
-    <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex">
+    <div className="bg-white rounded-2xl p-1 shadow-soft inline-flex mx-auto lg:mx-0">
       {options.map((option) => (
         <button
           key={option.value}
