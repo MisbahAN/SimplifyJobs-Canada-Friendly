@@ -99,7 +99,7 @@ MONGODB_DB_NAME=internships
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/SimplifyJobs-Canada-Friendly.git
+git clone https://github.com/misbahan/SimplifyJobs-Canada-Friendly.git
 cd SimplifyJobs-Canada-Friendly
 
 # Install dependencies
